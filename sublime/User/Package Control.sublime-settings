@@ -1,0 +1,23 @@
+{
+	"installed_packages":
+	[
+		"A File Icon",
+		"EditorConfig",
+		"Icons - FileIcons",
+		"JsPrettier",
+		"LSP",
+		"LSP-angular",
+		"LSP-bash",
+		"LSP-copilot",
+		"LSP-eslint",
+		"LSP-jdtls",
+		"LSP-typescript",
+		"Ngx HTML",
+		"Package Control",
+		"Terminus",
+		"Visual Studio Code Plus Scheme",
+	],
+	"in_process_packages":
+	[
+	],
+}

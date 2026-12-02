@@ -1,0 +1,4 @@
+// Settings in here override those in "LSP-eslint/LSP-eslint.sublime-settings"
+{
+  "node_path": "/Users/EWELAND2/.nvm/versions/node/v26.8.1/bin/node",
+}

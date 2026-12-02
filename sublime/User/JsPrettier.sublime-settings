@@ -1,0 +1,15 @@
+{
+  "prettier_cli_path": "/Users/EWELAND2/.nvm/versions/node/v26.8.1/bin/prettier",
+  "node_path": "/Users/EWELAND2/.nvm/versions/node/v26.8.1/bin/node",
+  "auto_format_on_save": false,
+  "prettier_options": {
+    "printWidth": 120,
+    "tabWidth": 2,
+    "singleQuote": true,
+    "trailingComma": "none",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "semi": true,
+    "useTabs": false
+  }
+}

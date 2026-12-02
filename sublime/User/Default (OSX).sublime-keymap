@@ -1,0 +1,6 @@
+[
+  { "keys": ["super+d"], "command": "duplicate_line" },
+  { "keys": ["super+backspace"], "command": "run_macro_file", "args": {"file": "res://Packages/Default/Delete Line.sublime-macro"} },
+  { "keys": ["super+r"], "command": "reindent", "args": {"single_line": false} },
+  { "keys": ["super+t"], "command": "toggle_terminus_panel" }
+]

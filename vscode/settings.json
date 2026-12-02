@@ -1,14 +1,7 @@
 {
-  "workbench.colorTheme": "Default Dark+ IntelliJ Theme",
-  "workbench.iconTheme": "vscode-icons",
-  "workbench.editor.showTabs": "multiple",
-  "workbench.editorAssociations": {
-    "git-rebase-todo": "default"
-  },
-  "workbench.editor.enablePreview": false,
+  "editor.fontSize": 14,
   "editor.codeLens": true,
   "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
-  "editor.fontSize": 14,
   "editor.renderWhitespace": "all",
   "editor.fontLigatures": false,
   "editor.formatOnSave": true,
@@ -20,10 +13,28 @@
   "editor.copyWithSyntaxHighlighting": false,
   "editor.tabCompletion": "on",
   "editor.linkedEditing": true,
-  "html.format.indentInnerHtml": true,
+  "git.autofetch": false,
+  "git.mergeEditor": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "debug.console.fontSize": 14,
+  "files.autoSave": "off",
+  "files.hotExit": "off",
+  "prettier.tabWidth": 2,
+  "prettier.singleQuote": true,
+  "prettier.printWidth": 120,
+  "prettier.trailingComma": "none",
+  "prettier.bracketSpacing": true,
+  "prettier.bracketSameLine": false,
+  "prettier.semi": true,
+  "prettier.useTabs": false,
   "terminal.integrated.fontSize": 14,
-  "terminal.external.osxExec": "iTerm.app",
   "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.allowMnemonics": true,
+  "terminal.integrated.inheritEnv": true,
+  "terminal.integrated.shellIntegration.enabled": false,
+  "terminal.integrated.shellIntegration.decorationsEnabled": "never",
+  "terminal.integrated.minimumContrastRatio": 1,
   "terminal.integrated.defaultProfile.osx": "zsh",
   "terminal.integrated.defaultProfile.linux": "zsh",
   "terminal.integrated.defaultProfile.windows": "Git Bash",
@@ -33,10 +44,7 @@
       "icon": "terminal-powershell"
     },
     "Command Prompt": {
-      "path": [
-        "${env:windir}\\Sysnative\\cmd.exe",
-        "${env:windir}\\System32\\cmd.exe"
-      ],
+      "path": ["${env:windir}\\Sysnative\\cmd.exe", "${env:windir}\\System32\\cmd.exe"],
       "args": [],
       "icon": "terminal-cmd"
     },
@@ -44,72 +52,16 @@
       "source": "Git Bash"
     },
     "WSL": {
-      "path": [
-        "C:\\WINDOWS\\System32\\wsl.exe"
-      ],
+      "path": ["C:\\WINDOWS\\System32\\wsl.exe"],
       "args": [],
       "icon": "terminal-ubuntu-wsl"
     }
   },
-  "debug.console.fontSize": 16,
-  "files.autoSave": "onFocusChange",
-  "vsicons.associations.fileDefault.file": null, // A max files to display with local history commands,
-  "git.mergeEditor": true,
-  "window.commandCenter": true,
-  "window.nativeTabs": true,
-  "settingsSync.ignoredSettings": [
-    "-java.configuration.runtimes",
-    "-java.jdt.ls.java.home",
-    "-window.zoomLevel"
-  ],
-  "diffEditor.ignoreTrimWhitespace": false,
-  "git.enableSmartCommit": true,
-  "githubPullRequests.defaultMergeMethod": "rebase",
-  "gitlens.hovers.currentLine.over": "line",
-  "gitlens.currentLine.enabled": false,
-  "gitlens.codeLens.enabled": false,
-  "gitlens.statusBar.enabled": false,
-  "gitlens.defaultDateFormat": "YYYY-MM-DD HH:MM",
-  "gitlens.defaultDateLocale": null,
-  "gitlens.defaultDateStyle": "absolute",
-  "gitlens.defaultDateShortFormat": "YYYY-MM-DD HH:MM",
-  "gitlens.defaultTimeFormat": "YYYY-MM-DD HH:MM",
-  "security.workspace.trust.untrustedFiles": "open",
-  "gitlens.hovers.enabled": false,
-  "git.autofetch": false,
-  "githubPullRequests.pullBranch": "never",
-  "prettier.requireConfig": true,
-  "prettier.tabWidth": 2,
+  "terminal.external.osxExec": "iTerm.app",
+  "terminal.external.linuxExec": "konsole",
+  "terminal.external.windowsExec": "wt.exe",
   "[java]": {
     "editor.defaultFormatter": "redhat.java"
-  },
-  "java.configuration.runtimes": [
-    {
-      "name": "JavaSE-25",
-      "path": "/Users/EWELAND2/.sdkman/candidates/java/25.0.3-tem",
-      "default": true
-    },
-  ],
-  "java.completion.enabled": true,
-  "java.jdt.ls.lombokSupport.enabled": true,
-  "java.signatureHelp.enabled": true,
-  "java.referencesCodeLens.enabled": true,
-  "java.format.enabled": true,
-  "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml",
-  "java.format.settings.profile": "GoogleStyle",
-  "java.autobuild.enabled": true,
-  "java.debug.settings.forceBuildBeforeLaunch": true,
-  "java.debug.settings.console": "integratedTerminal",
-  "java.server.launchMode": "Hybrid",
-  "java.debug.settings.showStaticVariables": false,
-  "java.debug.settings.showQualifiedNames": false,
-  "java.debug.settings.showToString": true,
-  "maven.showInExplorerContextMenu": true,
-  "maven.executable.preferMavenWrapper": false,
-  "js/ts.updateImportsOnFileMove.enabled": "always",
-  "github.copilot.nextEditSuggestions.enabled": true,
-  "github.copilot.enable": {
-        "*": true
   },
   "[shellscript]": {
     "editor.defaultFormatter": "mkhl.shfmt"
@@ -117,13 +69,39 @@
   "[lua]": {
     "editor.defaultFormatter": "JohnnyMorganz.stylua"
   },
-  "terminal.integrated.cursorBlinking": true,
-  "terminal.integrated.allowMnemonics": true,
-  "terminal.integrated.inheritEnv": true,
-  "terminal.integrated.shellIntegration.enabled": false,
-  "terminal.integrated.shellIntegration.decorationsEnabled": "never",
-  "terminal.integrated.minimumContrastRatio": 1,
-  "gitlens.ai.model": "vscode",
-  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
-  "chat.viewSessions.orientation": "stacked"
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "/Users/EWELAND2/.sdkman/candidates/java/25.0.3-tem",
+      "default": true
+    }
+  ],
+  "workbench.colorCustomizations": {
+    "terminal.background": "#131212",
+    "terminal.foreground": "#dddad6",
+    "terminal.ansiBlack": "#1D2021",
+    "terminal.ansiBrightBlack": "#665C54",
+    "terminal.ansiBrightBlue": "#0D6678",
+    "terminal.ansiBrightCyan": "#8BA59B",
+    "terminal.ansiBrightGreen": "#237e02",
+    "terminal.ansiBrightMagenta": "#8F4673",
+    "terminal.ansiBrightRed": "#FB543F",
+    "terminal.ansiBrightWhite": "#FDF4C1",
+    "terminal.ansiBrightYellow": "#FAC03B",
+    "terminal.ansiBlue": "#00a1f9",
+    "terminal.ansiCyan": "#8BA59B",
+    "terminal.ansiGreen": "#95C085",
+    "terminal.ansiMagenta": "#8F4673",
+    "terminal.ansiRed": "#FB543F",
+    "terminal.ansiWhite": "#A89984",
+    "terminal.ansiYellow": "#FAC03B"
+  },
+  "java.referencesCodeLens.enabled": true,
+  "java.referencesCodeLens.includeFields": true,
+  "java.implementationCodeLens": "all",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false
+  },
+  "settingsSync.ignoredSettings": ["-java.configuration.runtimes", "-window.zoomLevel"]
 }
