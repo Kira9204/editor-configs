@@ -1,16 +1,17 @@
 {
   "editor.fontSize": 14,
-  "editor.codeLens": true,
+  "editor.lineHeight": 1.5,
   "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
   "editor.renderWhitespace": "all",
   "editor.fontLigatures": false,
+  "editor.unicodeHighlight.nonBasicASCII": false,
+  "editor.codeLens": true,
   "editor.formatOnSave": true,
-  "editor.lineHeight": 1.5,
+  "editor.minimap.renderCharacters": true,
+  "editor.copyWithSyntaxHighlighting": false,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.tabSize": 2,
   "editor.minimap.scale": 2,
-  "editor.minimap.renderCharacters": true,
-  "editor.copyWithSyntaxHighlighting": false,
   "editor.tabCompletion": "on",
   "editor.linkedEditing": true,
   "git.autofetch": false,
@@ -76,7 +77,7 @@
   "java.configuration.runtimes": [
     {
       "name": "JavaSE-25",
-      "path": "/Users/EWELAND2/.sdkman/candidates/java/25.0.3-tem",
+      "path": "/usr/lib/jvm/java-25-openjdk",
       "default": true
     }
   ],
@@ -100,6 +101,9 @@
     "terminal.ansiWhite": "#A89984",
     "terminal.ansiYellow": "#FAC03B"
   },
+  "workbench.editor.wrapTabs": true,
+  "workbench.colorTheme": "IntelliJ IDEA Classic Dark",
+  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
   "java.referencesCodeLens.enabled": true,
   "java.referencesCodeLens.includeFields": true,
   "java.implementationCodeLens": "all",
@@ -107,5 +111,6 @@
     "*": true,
     "plaintext": false
   },
-  "settingsSync.ignoredSettings": ["-java.configuration.runtimes", "-window.zoomLevel"]
+  "settingsSync.ignoredSettings": ["-java.configuration.runtimes", "-window.zoomLevel"],
+  "chat.disableAIFeatures": true
 }

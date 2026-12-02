@@ -1,4 +1,5 @@
 angular.ng-template
+chadalen.vscode-jetbrains-icon-theme
 dbaeumer.vscode-eslint
 donjayamanne.githistory
 editorconfig.editorconfig
@@ -11,6 +12,7 @@ ms-vscode-remote.remote-ssh
 ms-vscode-remote.remote-ssh-edit
 ms-vscode.remote-explorer
 nico-mayer.git-differ
+oleksandrhavrysh.vscode-intellij-theme
 redhat.java
 vscjava.vscode-gradle
 vscjava.vscode-java-debug
