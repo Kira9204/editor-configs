@@ -1,14 +1,16 @@
-acoreyj.restart-ts-eslint-server
 angular.ng-template
 dbaeumer.vscode-eslint
+donjayamanne.githistory
 editorconfig.editorconfig
 esbenp.prettier-vscode
 firsttris.vscode-jest-runner
 johnnymorganz.stylua
+letmaik.git-tree-compare
 mkhl.shfmt
 ms-vscode-remote.remote-ssh
 ms-vscode-remote.remote-ssh-edit
 ms-vscode.remote-explorer
+nico-mayer.git-differ
 redhat.java
 vscjava.vscode-gradle
 vscjava.vscode-java-debug
