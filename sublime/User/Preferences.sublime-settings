@@ -6,11 +6,9 @@
   "always_prompt_for_file_reload": true,
   "ignored_packages":
   [
-    "LSP-copilot",
     "Vintage",
   ],
   "theme": "auto",
-  "color_scheme": "Dark+.sublime-color-scheme",
   "font_size": 14,
   "font_face": "JetBrainsMono Nerd Font Mono",
   "tab_size": 2,

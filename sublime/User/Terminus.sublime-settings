@@ -1,27 +1,23 @@
 {
   "theme": "user",
-
   "user_theme_colors": {
-    "background": "#131212",
-    "foreground": "#DDDAD6",
-    "caret": "#DDDAD6",
-
-    "black": "#1D2021",
-    "red": "#FB543F",
-    "green": "#95C085",
-    "brown": "#FAC03B",
-    "blue": "#00A1F9",
-    "magenta": "#8F4673",
-    "cyan": "#8BA59B",
-    "white": "#A89984",
-
-    "light_black": "#665C54",
-    "light_red": "#FB543F",
-    "light_green": "#237E02",
-    "light_brown": "#FAC03B",
-    "light_blue": "#0D6678",
-    "light_magenta": "#8F4673",
-    "light_cyan": "#8BA59B",
-    "light_white": "#FFFFFF"
+    "background": "#000000",
+    "foreground": "#CCCCCC",
+    "black": "#000000",
+    "red": "#CD3131",
+    "green": "#0DBC79",
+    "brown": "#E5E510",
+    "blue": "#2472C8",
+    "magenta": "#BC3FBC",
+    "cyan": "#11A8CD",
+    "white": "#E5E5E5",
+    "light_black": "#666666",
+    "light_red": "#F14C4C",
+    "light_green": "#23D18B",
+    "light_brown": "#F5F543",
+    "light_blue": "#3B8EEA",
+    "light_magenta": "#D670D6",
+    "light_cyan": "#29B8DB",
+    "light_white": "#E5E5E5"
   }
 }
