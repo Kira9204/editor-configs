@@ -81,6 +81,7 @@
       "default": true
     }
   ],
+  "window.restoreWindows": "none",
   "workbench.colorCustomizations": {
     "terminal.background": "#131212",
     "terminal.foreground": "#dddad6",
@@ -91,7 +92,7 @@
     "terminal.ansiBrightGreen": "#237e02",
     "terminal.ansiBrightMagenta": "#8F4673",
     "terminal.ansiBrightRed": "#FB543F",
-    "terminal.ansiBrightWhite": "#FDF4C1",
+    "terminal.ansiBrightWhite": "#FFFFFF",
     "terminal.ansiBrightYellow": "#FAC03B",
     "terminal.ansiBlue": "#00a1f9",
     "terminal.ansiCyan": "#8BA59B",
@@ -102,8 +103,8 @@
     "terminal.ansiYellow": "#FAC03B"
   },
   "workbench.editor.wrapTabs": true,
-  "workbench.colorTheme": "IntelliJ IDEA Classic Dark",
   "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-dark",
+  "workbench.startupEditor": "none",
   "java.referencesCodeLens.enabled": true,
   "java.referencesCodeLens.includeFields": true,
   "java.implementationCodeLens": "all",
@@ -112,5 +113,6 @@
     "plaintext": false
   },
   "settingsSync.ignoredSettings": ["-java.configuration.runtimes", "-window.zoomLevel"],
-  "chat.disableAIFeatures": true
+  "git.confirmSync": false,
+  "chat.viewSessions.orientation": "stacked"
 }

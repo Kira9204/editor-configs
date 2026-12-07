@@ -1,6 +1,27 @@
 {
   "theme": "user",
+
   "user_theme_colors": {
-    "003": "#c4a000",
-  },
+    "background": "#131212",
+    "foreground": "#DDDAD6",
+    "caret": "#DDDAD6",
+
+    "black": "#1D2021",
+    "red": "#FB543F",
+    "green": "#95C085",
+    "brown": "#FAC03B",
+    "blue": "#00A1F9",
+    "magenta": "#8F4673",
+    "cyan": "#8BA59B",
+    "white": "#A89984",
+
+    "light_black": "#665C54",
+    "light_red": "#FB543F",
+    "light_green": "#237E02",
+    "light_brown": "#FAC03B",
+    "light_blue": "#0D6678",
+    "light_magenta": "#8F4673",
+    "light_cyan": "#8BA59B",
+    "light_white": "#FFFFFF"
+  }
 }
